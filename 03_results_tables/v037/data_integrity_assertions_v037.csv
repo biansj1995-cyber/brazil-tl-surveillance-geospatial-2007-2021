@@ -1,0 +1,15 @@
+assertion,observed,expected,passed
+Repaired panel rows,1002600,1002600,True
+Repaired municipality count,5570,5570,True
+Repaired total cases,302884,302884,True
+Excluded municipality code present in repaired panel,False,False,True
+Unrepaired legacy reproduction files present in active directory,False,False,True
+Excluded municipality code present in ibge_municipality_population_denominators_2007_2021_repaired5570.csv,False,False,True
+Excluded municipality code present in brazil_municipality_coordinates_preliminary_repaired5570.csv,False,False,True
+Figure 1 2007 population,188238492,188238492,True
+Figure 2 Mato Grosso municipality count,141,141,True
+Figure 3 baseline total test rows,141382,141382,True
+Figure 3 Central-West baseline rows,6862,6862,True
+Supplementary Figure S1 source contains fixed holdout split,False,False,True
+Table 2 climate-only rows present,True,True,True
+Active non-archive files with excluded municipality code,0,0,True

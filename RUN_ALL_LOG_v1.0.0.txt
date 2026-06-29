@@ -1,0 +1,10 @@
+[START] repository root=/mnt/data/github_ready_work/brazil-tl-surveillance-geospatial-2007-2021
+[CHECK] reading analytic panel
+[CHECK] reading MODIS derived panel
+[CHECK] reading coordinate and population files
+[CHECK] reading model performance table
+[WRITE] 03_results_tables/reproduced_data_integrity_assertions.csv
+[FIGURES] regenerating deterministic no-grid figures
+[WRITE] PACKAGE_FILE_MANIFEST.csv
+[WRITE] checksums_sha256.txt
+[DONE] repository checks completed

@@ -1,0 +1,4 @@
+sample,event_year,full_rows,full_cases,complete_rows,complete_cases,row_coverage_pct,case_coverage_pct
+VI_only_complete_case,2019,66840,16813,66796,16813,99.934171154997,100.0
+VI_only_complete_case,2020,66840,17762,66806,17762,99.94913225613404,100.0
+VI_only_complete_case,2021,66840,16427,66805,16426,99.94763614602034,99.99391246119194

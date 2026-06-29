@@ -1,0 +1,17 @@
+assertion,observed,expected,passed
+panel rows,1002600,1002600,True
+panel municipalities,5570,5570,True
+panel total cases,302884,302884,True
+excluded municipality 510183 present in panel,False,False,True
+MODIS rows,1002600,1002600,True
+MODIS municipalities,5570,5570,True
+excluded municipality 510183 present in MODIS panel,False,False,True
+coordinate rows,5570,5570,True
+excluded municipality 510183 present in coordinates column res_muni,False,False,True
+population file rows,83550,83550,True
+population file municipalities,5570,5570,True
+VI-only fixed holdout observed total cases,51001,51001,True
+VI-only history RMSE rounded,0.821,0.821,True
+VI-only climate RMSE rounded,0.807,0.807,True
+VI+LST fixed holdout observed total cases,29757,29757,True
+VI+LST history RMSE rounded,0.748,0.748,True

@@ -1,0 +1,11 @@
+sample,macroregion,full_rows,complete_rows,row_coverage_pct,full_cases,complete_cases,case_coverage_pct
+VI_only_complete_case,Central-West,16812,16812,100.0,7912,7912,100.0
+VI_only_complete_case,North,16200,16196,99.97530864197532,22974,22973,99.9956472534169
+VI_only_complete_case,Northeast,64584,64500,99.86993682645856,11303,11303,100.0
+VI_only_complete_case,South,42876,42876,100.0,780,780,100.0
+VI_only_complete_case,Southeast,60048,60023,99.95836664002132,8033,8033,100.0
+VI_plus_LST_complete_case,Central-West,16812,6862,40.81608374970259,7912,3266,41.27906976744186
+VI_plus_LST_complete_case,North,16200,7984,49.28395061728395,22974,9045,39.37059284408462
+VI_plus_LST_complete_case,Northeast,64584,56386,87.30645361080144,11303,9966,88.17128196054145
+VI_plus_LST_complete_case,South,42876,23582,55.00046646142364,780,572,73.33333333333333
+VI_plus_LST_complete_case,Southeast,60048,46568,77.55129229949374,8033,6908,85.99526951325781

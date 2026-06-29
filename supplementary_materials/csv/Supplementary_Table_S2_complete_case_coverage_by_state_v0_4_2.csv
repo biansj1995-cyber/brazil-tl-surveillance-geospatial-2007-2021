@@ -1,0 +1,55 @@
+sample,res_state,state_name,macroregion,full_rows,complete_rows,row_coverage_pct,full_cases,complete_cases,case_coverage_pct
+VI_only_complete_case,11,Rondonia,North,1872,1872,100.0,2440,2440,100.0
+VI_only_complete_case,12,Acre,North,792,792,100.0,3188,3188,100.0
+VI_only_complete_case,13,Amazonas,North,2232,2232,100.0,4259,4259,100.0
+VI_only_complete_case,14,Roraima,North,540,540,100.0,994,994,100.0
+VI_only_complete_case,15,Para,North,5184,5180,99.92283950617283,8976,8975,99.98885918003565
+VI_only_complete_case,16,Amapa,North,576,576,100.0,1728,1728,100.0
+VI_only_complete_case,17,Tocantins,North,5004,5004,100.0,1389,1389,100.0
+VI_only_complete_case,21,Maranhao,Northeast,7812,7812,100.0,3710,3710,100.0
+VI_only_complete_case,22,Piaui,Northeast,8064,8064,100.0,147,147,100.0
+VI_only_complete_case,23,Ceara,Northeast,6624,6624,100.0,1825,1825,100.0
+VI_only_complete_case,24,Rio Grande do Norte,Northeast,6012,5973,99.35129740518964,15,15,100.0
+VI_only_complete_case,25,Paraiba,Northeast,8028,8028,100.0,220,220,100.0
+VI_only_complete_case,26,Pernambuco,Northeast,6660,6624,99.45945945945948,820,820,100.0
+VI_only_complete_case,27,Alagoas,Northeast,3672,3672,100.0,209,209,100.0
+VI_only_complete_case,28,Sergipe,Northeast,2700,2700,100.0,23,23,100.0
+VI_only_complete_case,29,Bahia,Northeast,15012,15003,99.9400479616307,4334,4334,100.0
+VI_only_complete_case,31,Minas Gerais,Southeast,30708,30708,100.0,6114,6114,100.0
+VI_only_complete_case,32,Espirito Santo,Southeast,2808,2808,100.0,713,713,100.0
+VI_only_complete_case,33,Rio de Janeiro,Southeast,3312,3290,99.33574879227052,198,198,100.0
+VI_only_complete_case,35,Sao Paulo,Southeast,23220,23217,99.98708010335918,1008,1008,100.0
+VI_only_complete_case,41,Parana,South,14364,14364,100.0,665,665,100.0
+VI_only_complete_case,42,Santa Catarina,South,10620,10620,100.0,82,82,100.0
+VI_only_complete_case,43,Rio Grande do Sul,South,17892,17892,100.0,33,33,100.0
+VI_only_complete_case,50,Mato Grosso do Sul,Central-West,2844,2844,100.0,263,263,100.0
+VI_only_complete_case,51,Mato Grosso,Central-West,5076,5076,100.0,5808,5808,100.0
+VI_only_complete_case,52,Goias,Central-West,8856,8856,100.0,1730,1730,100.0
+VI_only_complete_case,53,Distrito Federal,Central-West,36,36,100.0,111,111,100.0
+VI_plus_LST_complete_case,11,Rondonia,North,1872,519,27.72435897435897,2440,1101,45.12295081967213
+VI_plus_LST_complete_case,12,Acre,North,792,162,20.454545454545457,3188,811,25.439146800501884
+VI_plus_LST_complete_case,13,Amazonas,North,2232,373,16.71146953405018,4259,1481,34.773420990842915
+VI_plus_LST_complete_case,14,Roraima,North,540,148,27.40740740740741,994,183,18.41046277665996
+VI_plus_LST_complete_case,15,Para,North,5184,1883,36.32330246913581,8976,2926,32.59803921568628
+VI_plus_LST_complete_case,16,Amapa,North,576,430,74.65277777777779,1728,1293,74.82638888888889
+VI_plus_LST_complete_case,17,Tocantins,North,5004,4469,89.30855315747402,1389,1250,89.99280057595392
+VI_plus_LST_complete_case,21,Maranhao,Northeast,7812,6329,81.01638504864312,3710,2820,76.01078167115904
+VI_plus_LST_complete_case,22,Piaui,Northeast,8064,7677,95.20089285714286,147,136,92.51700680272108
+VI_plus_LST_complete_case,23,Ceara,Northeast,6624,5855,88.39070048309179,1825,1596,87.45205479452055
+VI_plus_LST_complete_case,24,Rio Grande do Norte,Northeast,6012,5908,98.270126413839,15,15,100.0
+VI_plus_LST_complete_case,25,Paraiba,Northeast,8028,3684,45.889387144992526,220,182,82.72727272727273
+VI_plus_LST_complete_case,26,Pernambuco,Northeast,6660,6245,93.76876876876878,820,803,97.92682926829268
+VI_plus_LST_complete_case,27,Alagoas,Northeast,3672,3626,98.74727668845316,209,209,100.0
+VI_plus_LST_complete_case,28,Sergipe,Northeast,2700,2624,97.1851851851852,23,23,100.0
+VI_plus_LST_complete_case,29,Bahia,Northeast,15012,14438,96.17639221955768,4334,4182,96.49284725426858
+VI_plus_LST_complete_case,31,Minas Gerais,Southeast,30708,25547,83.19330467630584,6114,5157,84.34739941118744
+VI_plus_LST_complete_case,32,Espirito Santo,Southeast,2808,2739,97.54273504273505,713,692,97.054698457223
+VI_plus_LST_complete_case,33,Rio de Janeiro,Southeast,3312,2797,84.45048309178745,198,173,87.37373737373737
+VI_plus_LST_complete_case,35,Sao Paulo,Southeast,23220,15485,66.6881998277347,1008,886,87.89682539682539
+VI_plus_LST_complete_case,41,Parana,South,14364,7600,52.9100529100529,665,470,70.67669172932331
+VI_plus_LST_complete_case,42,Santa Catarina,South,10620,7077,66.63841807909604,82,74,90.2439024390244
+VI_plus_LST_complete_case,43,Rio Grande do Sul,South,17892,8905,49.77084730605858,33,28,84.84848484848484
+VI_plus_LST_complete_case,50,Mato Grosso do Sul,Central-West,2844,1720,60.47819971870605,263,195,74.1444866920152
+VI_plus_LST_complete_case,51,Mato Grosso,Central-West,5076,1386,27.30496453900709,5808,2045,35.210055096418735
+VI_plus_LST_complete_case,52,Goias,Central-West,8856,3721,42.016711833785,1730,920,53.17919075144509
+VI_plus_LST_complete_case,53,Distrito Federal,Central-West,36,35,97.2222222222222,111,106,95.4954954954955

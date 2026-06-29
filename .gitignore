@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.tmp
+*.log
+!RUN_ALL_LOG*.txt

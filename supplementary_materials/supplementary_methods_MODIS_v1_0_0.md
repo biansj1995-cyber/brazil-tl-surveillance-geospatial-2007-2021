@@ -1,0 +1,19 @@
+# Supplementary Methods. MODIS processing provenance.
+
+Products and stored variables. The derived MODIS variables are labelled as MOD13Q1 V061 vegetation indices and MOD11A2 V061 land-surface temperature products. The analysis table stores monthly municipality-level variables named modis_ndvi, modis_evi, modis_lst_day_c, and modis_lst_night_c, together with observation-count and good-fraction variables. MOD13Q1 provides 16-day vegetation-index composites at 250 m resolution, and MOD11A2 provides 8-day land-surface-temperature/emissivity composites at 1 km resolution.
+
+AppEEARS provenance. The final MODIS table retained available AppEEARS-derived values. The derived package did not retain the original AppEEARS request identifiers, request dates, raw request JSON, output coordinate reference metadata, or original per-pixel QA exports. Therefore, those details cannot be reconstructed from the current derived package and should be verified against any archived AppEEARS job records before stronger satellite-processing claims are made.
+
+Google Earth Engine fallback. Missing MODIS batches were completed using Google Earth Engine fallback exports and harmonized to the same municipality-month column names. The current derived package documents the fallback status at row and variable level, but it does not retain the complete GEE script, reducer settings, geometry-simplification parameters, projection settings, or pixel-inclusion rules. We therefore use the GEE fallback outputs as derived covariates and treat these processing details as provenance limitations.
+
+Temporal conversion. The analysis uses calendar-month municipality summaries. For MOD13Q1 and MOD11A2 multi-day composites, the exact composite-to-calendar-month aggregation rule is not recoverable from the derived package alone. The manuscript therefore avoids claims about precise raw-granule aggregation and interprets MODIS variables as derived monthly municipality-level summaries.
+
+Scaling and units. Stored NDVI/EVI values are on approximately unitless vegetation-index scales, and stored LST values are in degrees Celsius according to variable names and observed ranges. The package does not contain the full raw scale-factor provenance, so analyses report the stored derived units rather than reconstructing raw product scaling.
+
+QA and good-fraction variables. The derived files include good-fraction variables for vegetation indices and day/night LST. Remaining LST missingness is substantial and is treated as QA/cloud-related missingness. The exact QA bitmask rules used before producing the derived monthly variables are not fully documented in the available package. This uncertainty is one reason that VI-only and VI+LST analyses are reported separately.
+
+Boundary and zonal aggregation. The package contains corrected municipality coordinates and municipality-month MODIS summaries, but it does not contain a complete boundary-version and zonal-aggregation provenance record. Boundary source, geometry version, reducer, projection handling, and pixel inclusion rules are unavailable in the current derived package and are listed as provenance limitations.
+
+AppEEARS/GEE reconciliation. The final corrected MODIS table combines retained AppEEARS-derived records with GEE fallback records. Where AppEEARS-derived values were available, they were retained; fallback exports filled missing batches where available; rows still missing after QA/cloud filtering remained missing. Supplementary Table S5 summarizes AppEEARS-derived rows, GEE fallback rows, and remaining missing rows after QA filtering for each MODIS variable.
+
+Selection risk. Vegetation-index coverage is nearly complete in the 2019–2021 holdout, whereas VI+LST complete-case coverage is selective and covers only 58.3% of holdout cases. This difference is reported explicitly because VI+LST models may be affected by cloud/QA selection and geographic coverage imbalance.

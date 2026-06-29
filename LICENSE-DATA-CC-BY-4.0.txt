@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Derived data, figures, tables, and documentation in this repository are released
+under CC BY 4.0 to the extent permitted by the terms of the original public data
+providers. See https://creativecommons.org/licenses/by/4.0/ for the full license.
+
+Users are responsible for complying with the terms of DATASUS/SINAN, IBGE,
+ECMWF/Copernicus ERA5-Land, UCSB CHIRPS, NASA LP DAAC/AppEEARS, Google Earth
+Engine, and other original data providers.

@@ -1,0 +1,28 @@
+{
+  "title": "Brazilian tegumentary leishmaniasis surveillance geospatial analysis, 2007-2021",
+  "upload_type": "dataset",
+  "description": "Derived municipality-month analytic data, model result tables, figure source data, deterministic figures, supplementary materials, and code for a Brazilian tegumentary leishmaniasis surveillance analysis covering 2007-2021. The repository contains derived, de-identified municipality-month files and does not redistribute individual-level surveillance records.",
+  "creators": [
+    {
+      "name": "Bian, Shijun"
+    },
+    {
+      "name": "Ge, Ge"
+    },
+    {
+      "name": "Yang, Rongya"
+    }
+  ],
+  "keywords": [
+    "tegumentary leishmaniasis",
+    "Brazil",
+    "SINAN",
+    "surveillance",
+    "MODIS",
+    "climate",
+    "geospatial epidemiology"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "access_right": "open"
+}
